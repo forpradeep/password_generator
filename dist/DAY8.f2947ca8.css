@@ -1,0 +1,21 @@
+body {
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+#root {
+  text-align: center;
+  background-color: #faebd7;
+  width: 500px;
+  padding: 20px 10px;
+}
+
+.second {
+  font-size: 20px;
+}
+/*# sourceMappingURL=DAY8.f2947ca8.css.map */
